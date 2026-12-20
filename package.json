@@ -1,6 +1,6 @@
 {
     "name":  "Nuvio TV Experimental",
-    "version":  "0.3.11",
+    "version":  "0.3.12",
     "type":  "module",
     "description":  "Hosted TizenBrew wrapper for Nuvio TV",
     "packageType":  "app",
@@ -20,6 +20,8 @@
     "files":  [
                   "app",
                   "icon.png",
-                  "README.md"
-              ]
+                  "README.md",
+                  "service.js"
+              ],
+    "serviceFile":  "service.js"
 }
