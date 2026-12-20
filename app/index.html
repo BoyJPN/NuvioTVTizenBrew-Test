@@ -1,16 +1,27 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="UTF-8">
-    <title>Nuvio Local - Diagnostico</title>
+<meta charset="UTF-8">
+<title>Nuvio Local</title>
+<style>
+body {
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 15%;
+}
+h1 { font-size: 56px; }
+p { font-size: 28px; }
+</style>
 </head>
-<body style="background:#111;color:white;font-size:32px">
-    <h1>Nuvio Local</h1>
-    <p>Iniciando servidor interno...</p>
-    <script>
-        setTimeout(function() {
-            window.location.replace("http://127.0.0.1:8090/");
-        }, 8000);
-    </script>
+<body>
+<h1>Nuvio Local</h1>
+<p id="status">Iniciando servidor interno...</p>
+<script>
+setTimeout(function() {
+    window.location.replace("http://127.0.0.1:8091/__status");
+}, 8000);
+</script>
 </body>
 </html>
