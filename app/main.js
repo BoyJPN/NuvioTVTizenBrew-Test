@@ -1,4 +1,4 @@
-﻿(function openHostedNuvioTv() {
+(function openHostedNuvioTv() {
   var hostedAppUrl = "http://192.168.100.25:8080/";
   var tvInput = window.tizen && window.tizen.tvinputdevice;
   var launchUrl = buildFreshHostedUrl();
